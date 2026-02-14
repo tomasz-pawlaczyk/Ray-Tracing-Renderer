@@ -3,8 +3,7 @@
 This project implements a progressive ray tracing renderer that generates photorealistic images of sphere-based scenes.  
 The rendering core is written in modern C++, while the application layer and UI are built in C# using Avalonia.
 
-
-<img title="" src="file:///C:/Users/tomas/AppData/Roaming/marktext/images/630386dcae933256727205b7efd968658d343854.png" alt="" width="558">
+<img src="images/7870166c80136b2b2e8c18e671a538edbb1e9390.png" width="558">
 
 <div align="center">
 <p>
@@ -70,8 +69,7 @@ r_{ij} = \dfrac{p_{ij}}{\|p_{ij}\|}$
 
 <br>
 
-<img title="" src="file:///C:/Users/tomas/AppData/Roaming/marktext/images/c603bb339d749c1ad44c9157b0f3d235f81d10af.png" alt="" width="434">
-
+<img src="images/c603bb339d749c1ad44c9157b0f3d235f81d10af.png" width="434">
 Pixel radiance is estimated progressively via Monte Carlo sampling
 
 $L \approx \dfrac{1}{N}\sum_{i=1}^{N} f(\omega_i)$
